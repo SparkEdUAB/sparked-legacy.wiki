@@ -50,4 +50,4 @@ Python is needed as part of the building Fibers
 1.  Open command prompt
 2.  Run: `npm install -g demeteorizer`
 
-With Demetoerizer installed, we can now proceed to [configuring the SparkEd user account](server/windows/05_Configuration). 
+With Demetoerizer installed, we can now proceed to [configuring the SparkEd user account](Windows-Configuration). 

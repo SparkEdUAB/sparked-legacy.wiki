@@ -139,4 +139,4 @@ You can also manually create a Windows Service by following the instructions on 
 5. Exit: `exit` and press Enter
 6. Verify that you can connect to the new database with the new user account.
 
-Now that MongoDB is installed you'll want to install [Node.js and IISnode](server/windows/03_NodeJS).
+Now that MongoDB is installed you'll want to install [Node.js and IISnode](Windows-NodeJS).

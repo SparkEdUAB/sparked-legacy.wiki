@@ -115,4 +115,4 @@ The firewall is set to only allow OpenSSH which is what you need.
 
 ### Next Steps 
 
-Now that MongoDB is installed you'll want to install and configure [Nginx as a reverse proxy](server/ubuntu/03_Nginx).
+Now that MongoDB is installed you'll want to install and configure [Nginx as a reverse proxy](Ubuntu-Nginx).

@@ -45,4 +45,4 @@
 
 *Note:* Make sure the Firewall is turned on
 
-With your OS installed and application user accounts created, next setup your [MongoDB instance](server/windows/02_MongoDB). 
+With your OS installed and application user accounts created, next setup your [MongoDB instance](Windows-MongoDB). 

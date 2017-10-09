@@ -53,4 +53,4 @@ Recommended and secure setting for all applications that will be used only inter
 
 ### Next Steps 
 
-With your OS installed and application user accounts created, next setup your [MongoDB instance](server/ubuntu/02_MongoDB). 
+With your OS installed and application user accounts created, next setup your [MongoDB instance](Ubuntu-MongoDB). 

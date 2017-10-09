@@ -107,4 +107,4 @@ _Note:_ This is not recommended for low connectivity deployments. Let's Encrypt 
 
 ## Next Steps 
 
-After installing Nginx we'll need to [install NodeJS and PM2](server/ubuntu/04_NodeJS).
+After installing Nginx we'll need to [install NodeJS and PM2](Ubuntu-NodeJS).

@@ -89,5 +89,5 @@ Make sure .NET 3.5 and 4.x are installed and started.
 3.  Run the installer, click `Install`, then `I Accept`
 4.  Click `Finish` then `Exit`
 
-With IIS Node installed, now you can build a Windows runnable version of SparkEd with [Demeteorizer](server/windows/04_Demeteorizer).
+With IIS Node installed, now you can build a Windows runnable version of SparkEd with [Demeteorizer](Windows-Demeteorizer).
 
