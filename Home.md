@@ -6,13 +6,13 @@ Welcome to the SparkEd Project Wiki! This wiki contains information that will he
 
 SparkEd is a MeteorJS application, so the bulk of the setup involves installing Node.js, Git, and the Meteor CLI. See the links below to configure your platform of choice.
 
-* [Windows](development/WindowsSetup)
-* [OS X](development/OSXSetup)
-* [Ubuntu (Linux)](development/UbuntuSetup)
+* [Windows](Windows-Development-Setup)
+* [OS X](OSX-Development-Setup)
+* [Ubuntu (Linux)](Ubuntu-Development-Setup)
 
 ## Production Builds
 
-For information on building a production release of SparkEd, see [the build documentation](development/Build).
+For information on building a production release of SparkEd, see [the build documentation](Build-Overview).
 
 ## Production Deployments
 
