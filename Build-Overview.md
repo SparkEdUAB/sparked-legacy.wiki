@@ -1,4 +1,4 @@
-# Manoap Release Builds
+# SparkEd Release Builds
 
 This step assumes that you've already done the following in your local development environment:
 
