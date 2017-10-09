@@ -34,7 +34,7 @@ Building for Windows has proven slightly tricky. We've opted to use Demeteorizer
 
 We've tested this process on Windows, but have not yet tried building from another platform and seeing if the resulting bundle runs on windows without any issues.
 
-See the [Windows Setup Documentation](Windows_Install) for more details. 
+See the [Windows Setup Documentation](Windows-Install) for more details. 
 
 ## Other Deployments 
 
