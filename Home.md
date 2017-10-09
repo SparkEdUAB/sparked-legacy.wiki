@@ -18,8 +18,8 @@ For information on building a production release of SparkEd, see [the build docu
 
 Our documentation outlines one method of performing a custom deployment of the SparkEd Application for the following platforms:
 
-* [Ubuntu](server/ubuntu/01_Install)
-* [Windows](server/windows/01_Install)
+* [Ubuntu](Ubuntu-Install)
+* [Windows](Windows-Install)
 
 Our team recommends using Ubuntu/Linux for SparkEd. While the Windows documentation will allow you to run the SparkEd Application through IIS, there may be additional steps needed to optimally configure and protect your server. 
 
