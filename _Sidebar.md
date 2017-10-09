@@ -1,0 +1,1 @@
+* [Home](https://github.com/SparkEdUAB/SparkEd/wiki)
