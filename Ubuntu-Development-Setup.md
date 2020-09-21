@@ -18,7 +18,7 @@ This page outlines how to configure your Ubuntu Machine for SparkEd Development.
 3. Install the NodeSourcePPA to get access to it’s contents: 
 
 ```
-curl –sL https://deb.nodesource.com/setup_6.x -o nodesource_setup.sh
+curl –sL https://deb.nodesource.com/setup_10.x -o nodesource_setup.sh
 ```
 
 3a. Inspect script content to verify integrity of the file: `nano nodesource_setup.sh`    
@@ -41,5 +41,5 @@ curl –sL https://deb.nodesource.com/setup_6.x -o nodesource_setup.sh
 
 1.  Cd into app directory
 2.  Install dependency packages: `meteor npm install`
-3.  Run the application: `meteor run`
+3.  Run the application: `meteor`
 4.  To verify that the application is running navigate to `http://localhost:3000` in your browser.
